@@ -1,4 +1,4 @@
- Client Dataset Dashboard — Tableau Project
+📊 Client Dataset Dashboard — Tableau Project
 
 An interactive, multi-page Tableau dashboard built on a comprehensive client dataset covering sales, marketing, customer behavior, delivery, risk, and AI-driven performance metrics. The workbook uses button-based navigation to move seamlessly between an executive overview, trend pages, and analytical deep-dives.
 
