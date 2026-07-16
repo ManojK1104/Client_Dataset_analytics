@@ -147,3 +147,7 @@ This dashboard was built to give both **executives** and **analysts** a single s
 
 - **Tableau Desktop** — dashboard design & interactivity
 - **CSV** — flat-file client dataset as the data source
+
+---
+## 👤 Author ManojKushwaha
+ [GitHub](https://github.com/ManojK1104)
