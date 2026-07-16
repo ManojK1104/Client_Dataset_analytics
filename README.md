@@ -55,7 +55,8 @@ This hub-and-spoke design keeps **Overview** as the central home screen, with ev
 ## 📄 Page-by-Page Breakdown
 
 ### 1. Overview (Home)
-<img width="300" height="270" alt="Screenshot 2026-07-13 220513" src="https://github.com/user-attachments/assets/d25805dd-23b0-455b-b771-618446696ce3" />
+<img width="300" height="270" alt="Screenshot 2026-07-16 185111" src="https://github.com/user-attachments/assets/a790e245-d2bc-45cd-91c4-2c612fc1a41e" />
+
 
 
 The main landing dashboard, combining KPIs with drill-down visuals.
@@ -68,25 +69,28 @@ The main landing dashboard, combining KPIs with drill-down visuals.
 - **Navigation:** Links out to Month-wise Sales, S.W.O.T, and RCA
 
 ### 2. Month wise Sales
-<img width="300" height="270" alt="Screenshot 2026-07-13 220521" src="https://github.com/user-attachments/assets/2eaaae52-35eb-4a29-9a94-245914228ae9" />
+<img width="300" height="270" alt="Screenshot 2026-07-16 185118" src="https://github.com/user-attachments/assets/7fa56626-7d71-4579-acf6-3a0ebc684543" />
+
 
 Trend view of sales performance over time, with a Forecast Indicator color legend.
 - **Navigation:** Jump to Month-wise Profit or back to Overview
 
 ### 3. Month wise Profit
-<img width="300" height="270" alt="Screenshot 2026-07-13 220528" src="https://github.com/user-attachments/assets/401ae21a-3843-4e96-b008-7024dd198e57" />
+<img width="300" height="270" alt="Screenshot 2026-07-16 185125" src="https://github.com/user-attachments/assets/2098a029-04c1-4883-8a48-05f7b929b367" />
+
 
 Trend view of profit performance over time, with a Forecast Indicator color legend.
 - **Navigation:** Back to Overview
 
 ### 4. RCA (Root Cause Analysis)
-<img width="300" height="270" alt="Screenshot 2026-07-13 220545" src="https://github.com/user-attachments/assets/b17a20e4-ee8c-4544-97e5-e3331cea892b" />
+<img width="300" height="270" alt="Screenshot 2026-07-16 185140" src="https://github.com/user-attachments/assets/1e9ad398-f381-4967-b6cc-6087623a613a" />
+
 
 Diagnostic page for investigating performance drivers/anomalies.
 - **Navigation:** Back to Overview
 
 ### 5. S.W.O.T
-<img width="300" height="270" alt="Screenshot 2026-07-13 220535" src="https://github.com/user-attachments/assets/0abe1ffd-7123-4b9d-ba34-0f0976e98e5d" />
+<img width="300" height="270" alt="Screenshot 2026-07-16 185132" src="https://github.com/user-attachments/assets/41cf57fd-e319-474d-9885-946177023bc5" />
 
 Strategic summary page (Strengths, Weaknesses, Opportunities, Threats) for business insight.
 - **Navigation:** Back to Overview
