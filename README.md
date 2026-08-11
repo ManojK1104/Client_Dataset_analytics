@@ -66,8 +66,7 @@ Trend view of monthly profit over the same period, also using the Actual vs. Est
 
 ### 4. S.W.O.T
 
-<img width="900" height="510" alt="Screenshot 2026-08-11 124033" src="https://github.com/user-attachments/assets/4e59e463-985f-439e-9c79-0c25906e31a5" />
-
+<img width="900" height="510" alt="swot" src="https://github.com/user-attachments/assets/4b576588-3484-4449-b1d4-556e1fd6bf34" />
 
 A strategic SWOT summary built directly from the dataset:
 
